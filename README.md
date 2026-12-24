@@ -132,9 +132,9 @@ Before running the scripts, update `OUTPUT_DIR`, `CUDA_VISIBLE_DEVICES`, and `--
 | [GTR](https://arxiv.org/abs/2305.12964)                      | [BLIP](https://github.com/salesforce/BLIP) |             |   47.53   | 68.23     | 75.91     | 42.91     |                              /                               |
 | [GAAP](https://www.ijcai.org/proceedings/2024/116)           | [BLIP](https://github.com/salesforce/BLIP) |             |   47.64   | 67.79     | 76.08     | 41.28     |                              /                               |
 | [MUMA](https://ojs.aaai.org/index.php/AAAI/article/view/32543 ) | [BLIP](https://github.com/salesforce/BLIP) |             |   59.52   | 77.79     | 84.65     | 52.75     |                              /                               |
-| **GTR+**                                                     | [BLIP](https://github.com/salesforce/BLIP) |             | **61.35** | **79.35** | **85.75** | **55.75** | **[Download](https://drive.google.com/file/d/1ZuFGroJ-Iqx30i73LeOSI_B-8Jcc5qcn/view?usp=drive_link)** |
-| **GTR+ (Pre-trained)**                                       | [BLIP](https://github.com/salesforce/BLIP) |      ✗      | **62.65** | **78.80** | **84.76** | **55.27** | **[Download](https://drive.google.com/file/d/1ZDo7KgSwVDjFNTVuyWqfMZ3awPuYUqhg/view?usp=drive_link)** |
-| **GTR+ (Pre-trained)**                                       | [BLIP](https://github.com/salesforce/BLIP) |      ✓      | **64.65** | **80.72** | **86.78** | **58.67** | **[Download](https://drive.google.com/file/d/1oHhPkk52BCljjVhLzHti-HwDin3HYGtk/view?usp=drive_link)** |
+| **GTR+**                                                     | [BLIP](https://github.com/salesforce/BLIP) |             | **61.35** | **79.35** | **85.75** | **55.75** | **[Download](https://huggingface.co/kismetJ/GTR/resolve/main/ckpts/BLIP/CUHK-PEDES/GTR%2B/checkpoint_best.pth?download=true)** |
+| **GTR+ (Pre-trained)**                                       | [BLIP](https://github.com/salesforce/BLIP) |      ✗      | **62.65** | **78.80** | **84.76** | **55.27** | **[Download](https://huggingface.co/kismetJ/GTR/resolve/main/ckpts/BLIP/CUHK-PEDES/pretrained/checkpoint_best.pth?download=true)** |
+| **GTR+ (Pre-trained)**                                       | [BLIP](https://github.com/salesforce/BLIP) |      ✓      | **64.65** | **80.72** | **86.78** | **58.67** | **[Download](https://huggingface.co/kismetJ/GTR/resolve/main/ckpts/BLIP/CUHK-PEDES/finetuned/checkpoint_best.pth?download=true)** |
 
 **ICFG-PEDES**
 
@@ -143,9 +143,9 @@ Before running the scripts, update `OUTPUT_DIR`, `CUDA_VISIBLE_DEVICES`, and `--
 | [GTR](https://arxiv.org/abs/2305.12964)                      | [BLIP](https://github.com/salesforce/BLIP) |             |   28.25   | 45.21     | 53.51     | 13.82     |                              /                               |
 | [GAAP](https://www.ijcai.org/proceedings/2024/116)           | [BLIP](https://github.com/salesforce/BLIP) |             |   27.12   | 44.91     | 53.56     | 11.43     |                              /                               |
 | [MUMA](https://ojs.aaai.org/index.php/AAAI/article/view/32543 ) | [BLIP](https://github.com/salesforce/BLIP) |             |   38.11   | 56.01     | 63.96     | 19.02     |                              /                               |
-| **GTR+**                                                     | [BLIP](https://github.com/salesforce/BLIP) |             | **47.81** | **64.97** | **71.94** | **28.75** | **[Download](https://drive.google.com/file/d/1LPTIfh6FbrFh_sBhoLiaDD5Q0UvtTZnG/view?usp=drive_link)** |
-| **GTR+ (Pre-trained)**                                       | [BLIP](https://github.com/salesforce/BLIP) |      ✗      | **47.53** | **64.32** | **71.39** | **25.38** | **[Download](https://drive.google.com/file/d/1R91hfkyvWuYPtuUv8nta5SEvRDTRdtVB/view?usp=drive_link)** |
-| **GTR+ (Pre-trained)**                                       | [BLIP](https://github.com/salesforce/BLIP) |      ✓      | **52.78** | **67.94** | **73.91** | **33.99** | **[Download](https://drive.google.com/file/d/1nYTpZgZFw8AVQbYYd9_k3hgoixb1T5_q/view?usp=drive_link)** |
+| **GTR+**                                                     | [BLIP](https://github.com/salesforce/BLIP) |             | **47.81** | **64.97** | **71.94** | **28.75** | **[Download](https://huggingface.co/kismetJ/GTR/resolve/main/ckpts/BLIP/ICFG-PEDES/GTR%2B/checkpoint_best.pth?download=true)** |
+| **GTR+ (Pre-trained)**                                       | [BLIP](https://github.com/salesforce/BLIP) |      ✗      | **47.53** | **64.32** | **71.39** | **25.38** | **[Download](https://huggingface.co/kismetJ/GTR/resolve/main/ckpts/BLIP/ICFG-PEDES/pretrained/checkpoint_best.pth?download=true)** |
+| **GTR+ (Pre-trained)**                                       | [BLIP](https://github.com/salesforce/BLIP) |      ✓      | **52.78** | **67.94** | **73.91** | **33.99** | **[Download](https://huggingface.co/kismetJ/GTR/resolve/main/ckpts/BLIP/ICFG-PEDES/finetuned/checkpoint_best.pth?download=true)** |
 
 **RSTPReid**
 
@@ -154,9 +154,9 @@ Before running the scripts, update `OUTPUT_DIR`, `CUDA_VISIBLE_DEVICES`, and `--
 |           [GTR](https://arxiv.org/abs/2305.12964)            | [BLIP](https://github.com/salesforce/BLIP) |             |     45.60 |     70.35 |     79.95 | 33.30     |                              /                               |
 |      [GAAP](https://www.ijcai.org/proceedings/2024/116)      | [BLIP](https://github.com/salesforce/BLIP) |             |     44.45 |     65.15 |     75.30 | 31.21     |                              /                               |
 | [MUMA](https://ojs.aaai.org/index.php/AAAI/article/view/32543 ) | [BLIP](https://github.com/salesforce/BLIP) |             |     54.35 |     76.05 |     83.65 | 40.50     |                              /                               |
-|                           **GTR+**                           | [BLIP](https://github.com/salesforce/BLIP) |             | **54.75** | **75.15** | **83.50** | **43.79** | **[Download](https://drive.google.com/file/d/1Dz_9rLgGPeCP4yLYH-7fFF2dYiBX3Z-W/view?usp=drive_link)** |
-|                    **GTR+ (Pre-trained)**                    | [BLIP](https://github.com/salesforce/BLIP) |      ✗      | **52.00** | **74.05** | **82.35** | **38.72** | **[Download](https://drive.google.com/file/d/11A8LlAsA_2kFJK5bcJS5HnF8BrDVpXr8/view?usp=drive_link)**                     |
-|                    **GTR+ (Pre-trained)**                    | [BLIP](https://github.com/salesforce/BLIP) |      ✓      | **55.70** | **76.55** | **84.25** | **43.86** | **[Download](https://drive.google.com/file/d/1R5Y9P5-KJJtr393q6kGcQIU5EIo6ZXmi/view?usp=drive_link)** |
+|                           **GTR+**                           | [BLIP](https://github.com/salesforce/BLIP) |             | **54.75** | **75.15** | **83.50** | **43.79** | **[Download](https://huggingface.co/kismetJ/GTR/resolve/main/ckpts/BLIP/RSTPReid/GTR%2B/checkpoint_best.pth?download=true)** |
+|                    **GTR+ (Pre-trained)**                    | [BLIP](https://github.com/salesforce/BLIP) |      ✗      | **52.00** | **74.05** | **82.35** | **38.72** | **[Download](https://huggingface.co/kismetJ/GTR/resolve/main/ckpts/BLIP/RSTPReid/pretrained/checkpoint_best.pth?download=true)**                     |
+|                    **GTR+ (Pre-trained)**                    | [BLIP](https://github.com/salesforce/BLIP) |      ✓      | **55.70** | **76.55** | **84.25** | **43.86** | **[Download](https://huggingface.co/kismetJ/GTR/resolve/main/ckpts/BLIP/RSTPReid/finetuned/checkpoint_best.pth?download=true)** |
 
 
 
@@ -166,22 +166,22 @@ Before running the scripts, update `OUTPUT_DIR`, `CUDA_VISIBLE_DEVICES`, and `--
 
 | Method   |                      Baseline                      | Fine-tuning | R@1   | R@5   | R@10  | mAP   |                          Checkpoint                          |
 | -------- | :------------------------------------------------: | :---------: | ----- | ----- | ----- | ----- | :----------------------------------------------------------: |
-| **GTR+** | [IRRA](https://github.com/anosorae/IRRA/tree/main) |             | 59.44 | 78.54 | 85.22 | 54.11 | **[Download](https://drive.google.com/file/d/1hbLyoTAeA8HvA5zPM51_dNgQKAUOq5pc/view?usp=drive_link)** |
-| **GTR+** | [IRRA](https://github.com/anosorae/IRRA/tree/main) |      ✓      | 77.13 | 90.82 | 94.49 | 68.37 | **[Download](https://drive.google.com/file/d/1xss3Wu2NVYm0vP9WmMzREIHSDWaLAVxL/view?usp=drive_link)** |
+| **GTR+** | [IRRA](https://github.com/anosorae/IRRA/tree/main) |             | 59.44 | 78.54 | 85.22 | 54.11 | **[Download](https://huggingface.co/kismetJ/GTR/resolve/main/ckpts/IRRA/CUHK-PEDES/GTR%2B/best0.pth?download=true)** |
+| **GTR+** | [IRRA](https://github.com/anosorae/IRRA/tree/main) |      ✓      | 77.13 | 90.82 | 94.49 | 68.37 | **[Download](https://huggingface.co/kismetJ/GTR/resolve/main/ckpts/IRRA/CUHK-PEDES/finetuned/best0.pth?download=true)** |
 
 **ICFG-PEDES**
 
 | Method   |                      Baseline                      | Fine-tuning | R@1   | R@5   | R@10  | mAP   |                          Checkpoint                          |
 | -------- | :------------------------------------------------: | :---------: | ----- | ----- | ----- | ----- | :----------------------------------------------------------: |
-| **GTR+** | [IRRA](https://github.com/anosorae/IRRA/tree/main) |             | 43.77 | 60.77 | 68.05 | 22.30 | **[Download](https://drive.google.com/file/d/1jvL9Q7hjn0W_0JrFPqvnHVdYImUphOMh/view?usp=drive_link)** |
-| **GTR+** | [IRRA](https://github.com/anosorae/IRRA/tree/main) |      ✓      | 67.80 | 82.81 | 87.66 | 41.00 | **[Download](https://drive.google.com/file/d/1E9s7-Gd-d8Krgo_1WmCapYSml_nwandd/view?usp=drive_link)** |
+| **GTR+** | [IRRA](https://github.com/anosorae/IRRA/tree/main) |             | 43.77 | 60.77 | 68.05 | 22.30 | **[Download](https://huggingface.co/kismetJ/GTR/resolve/main/ckpts/IRRA/ICFG-PEDES/GTR%2B/best1.pth?download=true)** |
+| **GTR+** | [IRRA](https://github.com/anosorae/IRRA/tree/main) |      ✓      | 67.80 | 82.81 | 87.66 | 41.00 | **[Download](https://huggingface.co/kismetJ/GTR/resolve/main/ckpts/IRRA/ICFG-PEDES/finetuned/best1.pth?download=true)** |
 
 **RSTPReid**
 
 | Method   |                      Baseline                      | Fine-tuning | R@1   | R@5   | R@10  | mAP   |                          Checkpoint                          |
 | -------- | :------------------------------------------------: | :---------: | ----- | ----- | ----- | ----- | :----------------------------------------------------------: |
-| **GTR+** | [IRRA](https://github.com/anosorae/IRRA/tree/main) |             | 50.45 | 73.45 | 82.35 | 37.68 | **[Download](https://drive.google.com/file/d/1WJhGlMqsJEDqN0UyVX5AxtRaZjev_V2_/view?usp=drive_link)** |
-| **GTR+** | [IRRA](https://github.com/anosorae/IRRA/tree/main) |      ✓      | 69.05 | 86.90 | 92.25 | 54.19 | **[Download](https://drive.google.com/file/d/1sZ7670RJMjOx-Xs7l3UHZGsVEzhA4EHW/view?usp=drive_link)** |
+| **GTR+** | [IRRA](https://github.com/anosorae/IRRA/tree/main) |             | 50.45 | 73.45 | 82.35 | 37.68 | **[Download](https://huggingface.co/kismetJ/GTR/resolve/main/ckpts/IRRA/RSTPReid/GTR%2B/best2.pth?download=true)** |
+| **GTR+** | [IRRA](https://github.com/anosorae/IRRA/tree/main) |      ✓      | 69.05 | 86.90 | 92.25 | 54.19 | **[Download](https://huggingface.co/kismetJ/GTR/resolve/main/ckpts/IRRA/RSTPReid/finetuned/best2.pth?download=true)** |
 
 
 
