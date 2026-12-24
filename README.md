@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://ieeexplore.ieee.org/abstract/document/11619579/"><strong>Paper</strong></a> ·
   <a href="https://github.com/Flame-Chasers/GTR"><strong>Code</strong></a> ·
-  <a href="https://flame-chasers.github.io/GTR/dataset/"><strong>LargeFine-Person</strong></a>
+  <a href="https://huggingface.co/kismetJ/GTR/tree/main/LargeFine-Person"><strong>LargeFine-Person</strong></a>
 </p>
 
 This repository contains the official PyTorch implementation of **Generative Retrieval for Unsupervised Text-Based Person Search**, published in **IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2026** [[Paper](https://ieeexplore.ieee.org/abstract/document/11619579/)].
@@ -75,17 +75,25 @@ dataset_root/
 
 ### LargeFine-Person Dataset
 
-Download our pre-training dataset [**LargeFine-Person**](https://flame-chasers.github.io/GTR/dataset/).
+Download [**LargeFine-Person** on Hugging Face](https://huggingface.co/kismetJ/GTR/tree/main/LargeFine-Person). The image archive and three annotation files total 18.12 GB.
 
-<!-- Dataset access chart is temporarily hidden while traffic is low.
-<p align="center">
-  <a href="https://flame-chasers.github.io/GTR/">
-    <img src="dataset_stats/assets/dataset-visitors.svg" alt="Cumulative LargeFine-Person dataset access statistics" width="100%">
-  </a>
-</p>
+| File | Contents | Size |
+| --- | ---: | ---: |
+| [`imgs.zip`](https://huggingface.co/kismetJ/GTR/resolve/main/LargeFine-Person/imgs.zip?download=true) | 1,203,797 JPEG images | 11.30 GB |
+| [`LargeFine_Person_qa.json`](https://huggingface.co/kismetJ/GTR/resolve/main/LargeFine-Person/LargeFine_Person_qa.json?download=true) | 1,190,553 annotations | 3.00 GB |
+| [`LargeFine_Person_com.json`](https://huggingface.co/kismetJ/GTR/resolve/main/LargeFine-Person/LargeFine_Person_com.json?download=true) | 1,199,874 annotations | 2.43 GB |
+| [`LargeFine_Person_sty.json`](https://huggingface.co/kismetJ/GTR/resolve/main/LargeFine-Person/LargeFine_Person_sty.json?download=true) | 1,198,990 annotations | 1.39 GB |
 
-The chart is updated daily by GitHub Actions and reports approximate cumulative visits to the tracked dataset link.
--->
+To download only the dataset with the Hugging Face CLI and extract the images, run the following commands from the directory that contains `dataset_root/`.
+
+```bash
+hf download kismetJ/GTR --include 'LargeFine-Person/*' --local-dir dataset_root
+unzip -q dataset_root/LargeFine-Person/imgs.zip -d dataset_root/LargeFine-Person
+```
+
+For a manual download, save all four files in `dataset_root/LargeFine-Person/` and extract `imgs.zip` there. The archive already contains the `imgs/` directory. Each `file_path` in the JSON files is relative to that directory.
+
+[SHA-256 checksums](https://huggingface.co/kismetJ/GTR/raw/main/SHA256SUMS) are available for all four files.
 
 ![Samples of our LargeFine-Person Dataset](figs/LargeFine-samples.png)
 
