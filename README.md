@@ -26,7 +26,8 @@ GTR+ combines three key components:
 ## Updates
 
 - **[2026]** Paper published in IEEE TPAMI.
-- **[2026-03-20]** Initial release of code.
+- **[2026-03-20]** Initial release of code and dataset.
+- **[2026-12-24]** Release of code and dataset on [Huggingface]{https://huggingface.co/kismetJ/GTR/tree/main}.
 - ...
 
 ## Setup
